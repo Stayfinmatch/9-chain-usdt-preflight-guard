@@ -24,11 +24,17 @@ One poisoned lookalike wallet or frozen Tether address means permanent loss. Run
 ```bash
 git clone https://github.com/Stayfinmatch/9-chain-usdt-preflight-guard.git
 cd 9-chain-usdt-preflight-guard
+```
 
-# Free guest preview (no API key needed)
+Free guest preview (no API key needed):
+
+```bash
 python3 preflight.py --wallet TQn9Y2khEsLJW1ChVWFMSMeRDow5KcbLSE --token USDT
+```
 
-# Paid mode (1,500-7,500 checks/mo via Whop key)
+Paid mode (1,500-7,500 checks/mo via Whop key):
+
+```bash
 export SKDATALABS_API_KEY="YOUR_WHOP_KEY"
 python3 preflight.py --wallet TQn9Y2khEsLJW1ChVWFMSMeRDow5KcbLSE --token USDT --amount 10000
 ```
