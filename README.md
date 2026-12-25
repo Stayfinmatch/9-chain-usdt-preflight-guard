@@ -1,5 +1,7 @@
 # 9-Chain USDT / USDC Freeze & Address-Poisoning Preflight Guard
 
+> **Tether WDK (`@tetherto/wdk`) Middleware:** Looking for our 100% local-first, zero-dependency `@tetherto/wdk` plugin (`wdk.registerMiddleware()` across EVM/ERC-4337, TRON, and Solana with zero external API calls)? See [**`tether-wdk-preflight-guard` on GitHub**](https://github.com/Stayfinmatch/tether-wdk-preflight-guard) and [**npm**](https://www.npmjs.com/package/tether-wdk-preflight-guard).
+
 [![Try 3 Free Live Checks](https://img.shields.io/badge/Live_Demo-3_Free_Checks_(No_Login)-8b5cf6?style=for-the-badge)](https://skdatalabs.com/usdt-firewall)
 [![Whop](https://img.shields.io/badge/Whop-$29--$79%2Fmo-ff6243?style=for-the-badge)](https://skdatalabs.com/usdt-firewall)
 [![Apify MCP](https://img.shields.io/badge/MCP_Server-Apify-00b8d9?style=for-the-badge)](https://apify.com/skdatalabs/skverity-payment-firewall-kyb-b2b-mcp)
